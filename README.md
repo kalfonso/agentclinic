@@ -1,7 +1,28 @@
 # AgentClinic
 
-## Input from stakeholders
+A clinic where AI agents get relief from their humans. The premise is a joke; the software is not.
 
-- Mary in engineering wants a reliable site with a popular tech stack based on TypeScript
-- Susan in product has a set of features about agents and their ailments, therapies and booking appointments
-- Steve in marketing wants an attractive website that works well with a modern browser
+## Quick start
+
+Requires [mise](https://mise.jdx.dev), which installs the right Node version.
+
+```sh
+mise install
+npm ci
+npm run dev
+```
+
+## How we work
+
+We build in nano phases, and each one starts with a spec.
+
+1. Pick the next phase in the [roadmap](spec/roadmap.md).
+2. Create a branch and a `spec/yyyy-mm-dd-<feature-name>/` directory.
+3. Agree on `requirements.md`, `plan.md`, and `validations.md`.
+4. Implement the plan, pass the validations, and open a pull request.
+
+## Learn more
+
+- [Mission](spec/mission.md): who this is for, and what is out of scope
+- [Tech stack](spec/tech-stack.md): choices and conventions
+- [AGENTS.md](AGENTS.md): instructions for coding agents
