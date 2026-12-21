@@ -7,7 +7,7 @@ A phase is done when its result works, its tests pass, type checking passes, and
 ## A. Running site
 
 - [x] **1. Tooling:** update the Node, TypeScript, and package setup; type checking passes.
-- [ ] **2. Hello, clinic:** Hono serves a home page.
+- [x] **2. Hello, clinic:** Hono serves a home page.
 - [ ] **3. First test:** Vitest checks that the home page responds.
 - [ ] **4. Layout:** a shared header, navigation, and footer.
 - [ ] **5. Base styles:** colors, type, and spacing in one stylesheet, responsive from the start.
