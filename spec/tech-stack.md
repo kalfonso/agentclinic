@@ -56,10 +56,9 @@ tests/
 
 These happen in the roadmap phase that first needs them:
 
-- `mise.toml`: pin Node to the active LTS instead of `latest`.
-- `tsconfig.json`: move from CommonJS/ES2016 to modern ES modules, and enable Hono JSX.
-- `package.json`: mark the project as an ES module and add `dev`, `start`, `test`, and `typecheck` scripts.
-- `.gitignore`: add `dist` and the local database file.
+- `tsconfig.json`: enable Hono JSX (phase 2).
+- `package.json`: add a `test` script (phase 3).
+- `.gitignore`: add the local database file (phase 7).
 
 ## Not decided yet
 
