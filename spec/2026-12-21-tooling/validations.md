@@ -6,18 +6,18 @@ The phase can be merged when every check below passes.
 
 Start from a clean checkout with no `node_modules/` or `dist/`.
 
-- [ ] `node -v` prints a `v26` version inside the project.
-- [ ] `npm ci` succeeds using the committed lockfile.
-- [ ] `npm run typecheck` exits with 0 and does not create `dist/`.
-- [ ] `npm run build` exits with 0 and creates `dist/index.js`.
-- [ ] `npm start` prints `Happy developing ✨` and exits with 0.
-- [ ] `npm run dev` prints the same line, and prints it again after `src/index.ts` is saved.
-- [ ] `git status` shows no files from `node_modules/` or `dist/`.
+- [x] `node -v` prints a `v26` version inside the project.
+- [x] `npm ci` succeeds using the committed lockfile.
+- [x] `npm run typecheck` exits with 0 and does not create `dist/`.
+- [x] `npm run build` exits with 0 and creates `dist/index.js`.
+- [x] `npm start` prints `Happy developing ✨` and exits with 0.
+- [x] `npm run dev` prints the same line, and prints it again after `src/index.ts` is saved.
+- [x] `git status` shows no files from `node_modules/` or `dist/`.
 
 ## Type checking catches errors
 
-- [ ] Add `const x: number = "a"` to `src/index.ts`. `npm run typecheck` fails with a type error.
-- [ ] Remove the line. `npm run typecheck` passes again.
+- [x] Add `const x: number = "a"` to `src/index.ts`. `npm run typecheck` fails with a type error.
+- [x] Remove the line. `npm run typecheck` passes again.
 
 ## CI
 
@@ -30,8 +30,8 @@ If there is still no remote when everything else passes, decide explicitly wheth
 
 ## Review
 
-- [ ] The change matches the scope in [requirements.md](requirements.md), with no Hono, JSX, Vitest, or database setup.
-- [ ] There are no runtime dependencies, and only three development dependencies.
-- [ ] `strict` is still on.
-- [ ] The README commands work as written.
-- [ ] `spec/tech-stack.md` and `spec/roadmap.md` are up to date.
+- [x] The change matches the scope in [requirements.md](requirements.md), with no Hono, JSX, Vitest, or database setup.
+- [x] There are no runtime dependencies, and only three development dependencies.
+- [x] `strict` is still on.
+- [x] The README commands work as written.
+- [x] `spec/tech-stack.md` and `spec/roadmap.md` are up to date.

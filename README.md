@@ -12,6 +12,13 @@ npm ci
 npm run dev
 ```
 
+## Commands
+
+- `npm run dev`: run the app and restart it when a file changes
+- `npm run typecheck`: check types without building
+- `npm run build`: compile to `dist/`
+- `npm start`: run the compiled app
+
 ## How we work
 
 We build in nano phases, and each one starts with a spec.
