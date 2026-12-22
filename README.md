@@ -14,6 +14,8 @@ npm ci
 npm run dev
 ```
 
+Then open <http://localhost:3000>. To use another port, set `PORT`, for example `PORT=4000 npm run dev`.
+
 ## Commands
 
 - `npm run dev`: run the app and restart it when a file changes

@@ -20,4 +20,8 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm run build
-      - run: npm start
+      - name: Smoke test the home page
+        run: |
+          npm start &
+          curl --fail --silent --show-error --retry 10 --retry-connrefused --retry-delay 1 \
+            http://localhost:3000/ | tee /dev/stderr | grep --quiet '<h1>AgentClinic</h1>'

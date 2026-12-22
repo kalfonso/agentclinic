@@ -56,7 +56,6 @@ tests/
 
 These happen in the roadmap phase that first needs them:
 
-- `tsconfig.json`: enable Hono JSX (phase 2).
 - `package.json`: add a `test` script (phase 3).
 - `.gitignore`: add the local database file (phase 7).
 
