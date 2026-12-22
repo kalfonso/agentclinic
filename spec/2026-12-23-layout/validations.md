@@ -22,14 +22,14 @@ The phase can be merged when every check below passes.
 
 ## In the browser
 
-- [ ] Press Tab on a fresh page load. "Skip to main content" appears first; pressing Enter moves focus to the main content.
-- [ ] Every link shows a visible focus outline.
-- [ ] At 320 pixels wide, the header has no horizontal scrolling and the navigation wraps.
-- [ ] With JavaScript turned off, the page looks and works the same.
+- [x] Press Tab on a fresh page load. "Skip to main content" appears first; pressing Enter moves focus to the main content.
+- [x] Every link shows a visible focus outline.
+- [x] At 320 pixels wide, the header has no horizontal scrolling and the navigation wraps.
+- [x] With JavaScript turned off, the page looks and works the same.
 
 ## CI
 
-- [ ] The workflow passes on the pull request, including the smoke test.
+- [x] The workflow passes on the pull request, including the smoke test.
 
 ## Review
 
