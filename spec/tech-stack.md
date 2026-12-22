@@ -57,7 +57,6 @@ tests/
 
 These happen in the roadmap phase that first needs them:
 
-- `package.json`: add a `test` script (phase 3).
 - `.gitignore`: add the local database file (phase 7).
 
 ## Not decided yet
