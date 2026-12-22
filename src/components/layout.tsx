@@ -3,9 +3,10 @@ import { Footer } from './footer.js'
 import { Header } from './header.js'
 import { Main } from './main.js'
 
-type LayoutProps = PropsWithChildren<{ title: string }>
+// path is the current page's path, used to mark its navigation link as current.
+type LayoutProps = PropsWithChildren<{ title: string; path: string }>
 
-export function Layout({ title, children }: LayoutProps) {
+export function Layout({ title, path, children }: LayoutProps) {
   return (
     <html lang="en">
       <head>
@@ -15,7 +16,10 @@ export function Layout({ title, children }: LayoutProps) {
         <link rel="stylesheet" href="/styles.css" />
       </head>
       <body>
-        <Header />
+        <a class="skip-link" href="#main">
+          Skip to main content
+        </a>
+        <Header path={path} />
         <Main>{children}</Main>
         <Footer />
       </body>
