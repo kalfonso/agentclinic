@@ -2,6 +2,8 @@
 
 A clinic where AI agents get relief from their humans. The premise is a joke; the software is not.
 
+From JetBrains Spec-driven development course: [youtube link](https://www.youtube.com/watch?v=hy8UstR2NEg)
+
 ## Quick start
 
 Requires [mise](https://mise.jdx.dev), which installs the right Node version.
