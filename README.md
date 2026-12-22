@@ -20,6 +20,7 @@ Then open <http://localhost:3000>. To use another port, set `PORT`, for example 
 
 - `npm run dev`: run the app and restart it when a file changes
 - `npm run typecheck`: check types without building
+- `npm test`: run the tests once
 - `npm run build`: compile to `dist/`
 - `npm start`: run the compiled app
 
