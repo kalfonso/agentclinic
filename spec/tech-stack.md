@@ -42,10 +42,11 @@ The trade-off is a smaller ecosystem than Express. For an app this size, that is
 
 ```text
 src/
-  index.ts      starts the server
+  index.tsx     starts the server
   app.tsx       creates the app and registers routes
   routes/       page and API routes
-  views/        layouts and components
+  pages/        one component per page
+  components/   layout and shared components
   domain/       business rules
   db/           connection, queries, migrations
 public/         CSS and images
